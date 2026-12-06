@@ -42,3 +42,8 @@ The actual access-control behaviour depends on the security configuration and fi
 ### 4. Conclusion
 
 This verification demonstrates the importance of checking AI-generated explanations against the actual source code. The team identified an inaccurate assumption made by the LLM and corrected it using evidence from the project's configuration.
+
+## AI Usage Log
+- Prompt: Check whether all API endpoints in RecipeAPI require authentication based on SecurityConfig.java
+- LLM Output: The LLM incorrectly claimed all REST endpoints under /api/** require login authentication.
+- Verification Result: The SecurityConfig uses permitAll() for /api/**, authentication is not required.
